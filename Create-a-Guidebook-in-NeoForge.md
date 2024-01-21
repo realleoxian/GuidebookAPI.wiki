@@ -1,0 +1,1 @@
+For create a Guidebook for your mod in NeoForge you need to create a class who has de Annotation "@Guidebook" and implements "IGuidebook"
