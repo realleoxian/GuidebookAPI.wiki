@@ -1,10 +1,6 @@
 # Setup
 
-<details>
-
-<summary>Implementing with curseforge</summary>
-
-First of all, we need to put the repository, in this case, cursemaven.
+First of all, we need to put the repository (cursemaven)
 
 ```gradle
 repositories {
@@ -29,4 +25,3 @@ dependencies {
     implementation "curse.maven:curse.maven:guidebookapi-949923:<fileid>"
 }
 ```
-</details>
