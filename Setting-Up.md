@@ -7,13 +7,13 @@ This guide is for learn how make a Guide with GuidebookAPI, this chapter is for 
 
 ## Repositories
 
-Because i don't have any maven repo for myself we are using the [Cursemaven][cursemaven] instead.
+Because i don't have any maven repo for myself we are using the [modrinth api maven][modrinthmaven] repository instead.
 
 ```gradle
 // In build.gradle repositories block
 repositories {
-    maven {
-        url 'https://cursemaven.com'
+     maven {
+        url = "https://api.modrinth.com/maven"
     }
     // other repositories of the project...
 }
@@ -25,10 +25,10 @@ Once you put the maven repository, in the `dependencies` block of `build.gradle`
 
 ```gradles
 dependencies {
-    implementation 'curse.maven:guidebookapi-949923:<fileid> 
+    modImplementation/implementation "maven.modrinth:guidebookapi:1.20.6-3.0.0-neoforge" // Or fabric if you're using the fabric version 
 }
 ```
 
-You can see how to get the `<fileid>` on [the Cursemaven page][cursemaven], below explains how to get it.
+You can see better how use Modrinth maven [here][modrinthmaven]
 
-[cursemaven]: https://www.cursemaven.com/
+[modrinthmaven]:https://support.modrinth.com/en/articles/8801191-modrinth-maven
